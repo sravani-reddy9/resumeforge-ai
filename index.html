@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Task Tracker</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white/90 backdrop-blur-md w-full max-w-md p-7 rounded-3xl shadow-2xl border border-white">
+
+    <h1 class="text-3xl font-extrabold text-center text-gray-900">
+      📚 Smart Task Tracker
+    </h1>
+
+    <p class="text-center text-gray-500 mt-2">
+      Manage your student tasks easily
+    </p>
+
+    <div class="flex gap-2 mt-6">
+      <input 
+        id="taskInput"
+        type="text" 
+        placeholder="Enter your task..."
+        class="flex-1 border border-gray-300 rounded-xl px-4 py-2 outline-none focus:ring-2 focus:ring-purple-400 placeholder:text-gray-400"
+      />
+
+      <button 
+        id="addBtn"
+        class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-5 py-2 rounded-xl hover:scale-105 hover:shadow-xl transition-all duration-300 shadow-md"
+      >
+        Add
+      </button>
+    </div>
+
+    <div class="flex justify-center gap-3 mt-5">
+      <button class="bg-blue-100 text-blue-700 px-3 py-1 rounded-lg hover:bg-blue-200 transition">
+        All
+      </button>
+
+      <button class="bg-green-100 text-green-700 px-3 py-1 rounded-lg hover:bg-green-200 transition">
+        Completed
+      </button>
+
+      <button class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-lg hover:bg-yellow-200 transition">
+        Pending
+      </button>
+    </div>
+
+    <div id="taskList" class="mt-6 space-y-3">
+      <div id="emptyMessage" class="text-center text-gray-400 border-2 border-dashed border-purple-200 rounded-xl p-6">
+        No tasks added yet
+      </div>
+    </div>
+
+    <div class="mt-6">
+      <p class="text-sm text-gray-600 mb-2">📈 Progress</p>
+
+      <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+        <div id="progressBar" class="bg-gradient-to-r from-blue-600 to-purple-600 h-3 rounded-full w-0 transition-all duration-500"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
